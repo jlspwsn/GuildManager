@@ -1,0 +1,14 @@
+## Interface: 70300
+## Title: 公会管家
+## Notes: 公会管理工具：小号档案分组 / 统一备注同步 / 自动记录加入时间 / 小地图按钮
+## Author: GuildManager
+## Version: 1.1.0
+## SavedVariables: GuildManagerDB
+## IconTexture: Interface\Icons\INV_Misc_GroupNeedMore
+
+GuildManager.lua
+core.lua
+ui.lua
+minimap.lua
+advanced.lua
+AuroraSkin.lua
